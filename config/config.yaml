@@ -69,9 +69,8 @@ platforms:
     - id: "toutiao"
       name: "今日头条"
       expected_domain: "toutiao.com"
-    - id: "baidu"
-      name: "百度热搜"
-      expected_domain: "baidu.com"
+    - id: "ithome"
+      name: "IT之家"
     - id: "wallstreetcn-hot"
       name: "华尔街见闻"
       expected_domain: "wallstreetcn.com"
@@ -81,9 +80,8 @@ platforms:
     - id: "bilibili-hot-search"
       name: "bilibili 热搜"
       expected_domain: "bilibili.com"
-    - id: "cls-hot"
-      name: "财联社热门"
-      expected_domain: "cls.cn"
+    - id: "github"
+      name: "GitHub"
     - id: "ifeng"
       name: "凤凰网"
       expected_domain: "ifeng.com"
@@ -118,7 +116,7 @@ rss:
   freshness_filter:
     enabled: true                     # 是否启用新鲜度过滤（true=启用, false=关闭）
 
-    max_age_days: 1                   # 最大文章年龄（天）
+    max_age_days: 30                   # 最大文章年龄（天）
                                       # - 正整数：只推送 N 天内的文章
                                       # - 0：禁用过滤，推送所有文章
 
@@ -130,16 +128,10 @@ rss:
     - id: "hacker-news"
       name: "Hacker News"
       url: "https://hnrss.org/frontpage"
-
-    - id: "ruanyifeng"
-      name: "阮一峰的网络日志"
-      url: "http://www.ruanyifeng.com/blog/atom.xml"
-      enabled: false                  # 禁用
-      # max_age_days: 3               # 示例：推送 3 天内的文章（更新较慢的博客）
-     
-    - id: "yahoo-finance"
-      name: "雅虎财经"
-      url: "https://finance.yahoo.com/news/rssindex"
+    
+    - id: "Pubmed"
+      name: "PubMed文献"
+      url: "https://pubmed.ncbi.nlm.nih.gov/rss/search/105mR7PWtbWPdkZEz4fZ5Miv4eBCa-V-Haj5nmxdXl_8wS6kEW/?limit=15&utm_campaign=pubmed-2&fc=20261221234338"
 
     # 自定义源示例
     # - id: "custom-feed"
